@@ -25,13 +25,13 @@ export default function AboutUs() {
           <p>
             The dedicated, caring staff of Three Rivers Behavioral Health
             Inpatient services deliver patient- and family-centered care to
-            Older Adults.
+            Geriatric patients.
           </p>
 
           <h3 className="font-semibold">Three Rivers Residential</h3>
           <p>
             Three Rivers Residential delivers services for patients ages 18 and
-            older. Specializing in Adult and Older Adult Inpatient/Residential
+            older. Specializing in Adult and Geriatric Inpatient/Residential
             unit services with primary psychiatric diagnoses, we provide
             comprehensive, individualized care to our patients based on their
             psychological and physical needs.
@@ -108,7 +108,7 @@ export default function AboutUs() {
             className="text-xl font-semibold text-primary"
           >
             Three Rivers Behavioral Health Focuses on the Needs of Adults and
-            Older Adults
+            Geriatric Patients
           </h2>
           <p>
             Our dedicated team is here to help. Our clinical team is available

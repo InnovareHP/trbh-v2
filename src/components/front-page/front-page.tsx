@@ -20,7 +20,10 @@ const IntroductionPage = () => {
         <div className="h-4 w-full bg-gradient-to-r from-cyan-600 via-gray-300 to-cyan-600"></div>
       </header>
 
-      <section className="bg-[#f3f3f3] w-full" aria-labelledby="mission-heading">
+      <section
+        className="bg-[#f3f3f3] w-full"
+        aria-labelledby="mission-heading"
+      >
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-10">
           <div>
             <img
@@ -43,8 +46,8 @@ const IntroductionPage = () => {
             <p className="text-gray-700 leading-relaxed mb-6 text-sm md:text-lg">
               Three Rivers Behavioral Health Hospital is a dedicated, and
               trusted psychiatric facility. Three Rivers brings you the
-              comprehensive services that include Inpatient Adult and Older
-              Adult Psychiatric Hospitalization, Adult Residential Mental Health
+              comprehensive services that include Inpatient Adult and Geriatric
+              Psychiatric Hospitalization, Adult Residential Mental Health
               Services and Intensive Outpatient Programming. We strive to
               provide short term care and treatment to Adult patients with
               psychiatric diagnoses. Providing our patients with compassionate

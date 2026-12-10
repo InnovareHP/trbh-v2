@@ -21,7 +21,7 @@ export default function WhyThreeRivers() {
         <p>
           Three Rivers Behavioral Health Inpatient Treatment program stands out
           as one of the very few hospitals that exclusively admit and treat
-          older adults with primary psychiatric diagnoses in the inpatient
+          geriatric patients with primary psychiatric diagnoses in the inpatient
           setting.
         </p>
         <p>

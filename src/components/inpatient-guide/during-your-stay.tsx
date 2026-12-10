@@ -29,7 +29,7 @@ const DuringYourStay = () => {
           </p>
           <p>
             Our inpatient unit provides specialized acute psychiatric care for
-            adults and older adults. We believe every patient deserves
+            adults and geriatric patients. We believe every patient deserves
             individualized attention, which is why our secure environment is
             staffed by a multidisciplinary team that includes psychiatrists,
             nurses, nurse practitioners, nursing assistants, mental health

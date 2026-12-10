@@ -28,10 +28,10 @@ const DuringYourStay = () => {
           </p>
           <p>
             Our unit specializes in providing acute psychiatric care for adults
-            and older adults. We believe our patients deserve individualized
-            care, which is why our secure environment is staffed by a dedicated
-            team including psychiatrists, mental health technicians, nurses,
-            nurse practitioners, nursing assistants,
+            and geriatric patients. We believe our patients deserve
+            individualized care, which is why our secure environment is staffed
+            by a dedicated team including psychiatrists, mental health
+            technicians, nurses, nurse practitioners, nursing assistants,
           </p>
         </div>
       </div>
@@ -163,7 +163,7 @@ const DuringYourStay = () => {
           <p>
             Scheduled video conference calls with significant others may also be
             arranged, when appropriate, in coordination with clinical staff.
-            This option can be especially helpful for older adults who may
+            This option can be especially helpful for geriatric patients who may
             benefit from visual connection, or for patients wishing to connect
             with loved ones under the age of 18.
           </p>

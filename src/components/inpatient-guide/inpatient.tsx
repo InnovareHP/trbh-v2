@@ -58,25 +58,23 @@ const IntensiveOutpatient = () => {
           </ul>
 
           <p>
-            TRBH IOP provides group therapy and
-            individual/family/significant-other therapy using evidenced-based
-            treatment modalities and holistic, trauma-informed interventions.
-            Therapy services are strengths-based, person-centered, and
-            trauma-informed. Evidenced-based treatment modalities include, but
-            are not limited to, Cognitive Behavioral Therapy (CBT), Dialectical
-            Behavior Therapy (DBT), Acceptance and Commitment Therapy (ACT),
-            Motivational Interviewing (MI), Phases 1 and 2 of Eye Movement
-            Desensitization and Reprocessing Therapy (EMDR), and Person-Centered
-            Therapy. Other individual treatment modalities can include
-            Experiential Therapies, Holistic Therapies, Recreational and
-            Activity-based Therapies, Art Therapy and interventions, and Social
-            Skills Training.
+            TRBH IOP provides group therapy using evidenced-based treatment
+            modalities and holistic, trauma-informed interventions. Therapy
+            services are strengths-based, person-centered, and trauma-informed.
+            Evidenced-based treatment modalities include, but are not limited
+            to, Cognitive Behavioral Therapy (CBT), Dialectical Behavior Therapy
+            (DBT), Acceptance and Commitment Therapy (ACT), Motivational
+            Interviewing (MI), Phases 1 and 2 of Eye Movement Desensitization
+            and Reprocessing Therapy (EMDR), and Person-Centered Therapy. Other
+            treatment modalities can include Experiential Therapies, Holistic
+            Therapies, Recreational and Activity-based Therapies, Art Therapy
+            and interventions, and Social Skills Training.
           </p>
 
           <p>
-            Our IOP bridges the gap between acute care and individual therapy,
-            can be an alternative for inpatient treatment, or serve as a
-            step-down from residential or acute mental health treatment.
+            Our IOP bridges the gap between acute care and outpatient care, can
+            be an alternative for inpatient treatment, or serve as a step-down
+            from residential or acute mental health treatment.
           </p>
 
           <h2

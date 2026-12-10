@@ -104,9 +104,8 @@ const Residential = () => {
             <li>Individualized treatment and teaching support plans</li>
             <li>Substance abuse group therapy and AA/NA groups</li>
             <li>Self-care, life, and social skills training</li>
-            <li>Family therapy and education</li>
             <li>Recreational therapy</li>
-            <li>Individual and group treatment modalities</li>
+            <li>Group treatment modalities</li>
           </ul>
 
           <p className="text-gray-700 leading-relaxed">

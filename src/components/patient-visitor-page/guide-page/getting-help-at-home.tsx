@@ -56,12 +56,11 @@ const GettingHelpAtHome = () => {
 
       <p>
         Because Three Rivers Behavioral Inpatient mental health program
-        specializes in the care of older adults, discharge planning and
-        aftercare support might include assistance with activities of daily
-        living, such as:
+        specializes in geriatric care, discharge planning and aftercare support
+        might include assistance with activities of daily living, such as:
       </p>
 
-      <ul className="list-disc list-inside space-y-1 pl-6 text-black"    >
+      <ul className="list-disc list-inside space-y-1 pl-6 text-black">
         <li>Personal Care: Bathing, toileting, dressing, eating</li>
         <li>Household Tasks: Shopping, cooking, laundry, cleaning</li>
         <li>

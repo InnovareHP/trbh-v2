@@ -21,10 +21,10 @@ export default function ConditionsTherapyPrograms() {
         </p>
         <p>
           Our comprehensive approach features activities including personalized
-          therapy programs (a combination of individual, family, recreation,
-          group, and adjunctive therapies depending on the patient) and daily
-          living skills groups designed to improve memory, address mood
-          regulation, and provide relaxation.
+          therapy programs (a combination of recreation, group, and adjunctive
+          therapies depending on the patient) and daily living skills groups
+          designed to improve memory, address mood regulation, and provide
+          relaxation.
         </p>
 
         <h3 className="text-xl font-semibold text-[#0097b2]">
@@ -54,28 +54,6 @@ export default function ConditionsTherapyPrograms() {
         <h3 className="text-xl font-semibold text-[#0097b2]">
           Personalized Therapy Programs
         </h3>
-
-        <p className="font-bold">Individual Therapy</p>
-        <p>
-          Tailored sessions where patients discuss their treatment plans,
-          discharge preparations, and address any current issues with their
-          therapist. The purpose of individual therapy is to keep patients
-          involved, track goal progress, and improve the patient’s ability to
-          problem-solve.
-        </p>
-
-        <p className="font-bold">Family Therapy</p>
-        <p>
-          At Three Rivers Behavioral Health, we prioritize involving family
-          members in patient care due to their invaluable knowledge of the
-          patient’s family history and insights into the patient’s experiences.
-          Family members often play a pivotal role in encouraging patients to
-          seek psychiatric treatment. If patients or their legal guardians opt
-          for family involvement during their treatment at Three Rivers
-          Behavioral Health, our therapists facilitate family therapy sessions.
-          These sessions assist the patient’s family in setting goals,
-          evaluating progress, and strengthening family bonds.
-        </p>
 
         <p className="font-bold">Recreation Therapy</p>
         <p>
