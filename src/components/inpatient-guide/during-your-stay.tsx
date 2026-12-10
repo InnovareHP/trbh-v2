@@ -145,8 +145,8 @@ const DuringYourStay = () => {
         </p>
         <p>
           When appropriate, scheduled video calls may also be arranged through
-          clinical staff. This option can be especially meaningful for older
-          adults or those wishing to connect with loved ones under the age of
+          clinical staff. This option can be especially meaningful for geriatric
+          patients or those wishing to connect with loved ones under the age of
           18.
         </p>
       </section>
