@@ -52,6 +52,65 @@ export default function ConditionsTherapyPrograms() {
         </ul>
 
         <h3 className="text-xl font-semibold text-[#0097b2]">
+          Patient and Family Support
+        </h3>
+
+        <p className="font-bold">Individualized Clinical Support</p>
+        <p>
+          We are committed to providing individualized clinical support that
+          recognizes the unique needs, preferences, and circumstances of every
+          patient. Through compassionate, patient-centered care, collaboration,
+          and evidence-based clinical guidance, we strive to ensure each
+          individual receives the appropriate support, resources, and
+          interventions to promote optimal outcomes, enhance the care
+          experience, and support their overall well-being.
+        </p>
+
+        <p className="font-bold">Therapeutic Patient Support</p>
+        <p>
+          Our commitment is to provide compassionate, patient-centered
+          therapeutic support in a safe, respectful, and healing environment. We
+          recognize that every patient has unique physical, emotional, and
+          psychosocial needs. Through active listening, empathy, encouragement,
+          and therapeutic communication, we strive to promote trust, dignity,
+          comfort, and emotional well-being throughout the hospital experience.
+        </p>
+        <p>
+          We are dedicated to empowering patients, fostering hope, reducing
+          anxiety, and supporting positive coping strategies while honoring each
+          individual’s values, preferences, and personal journey toward
+          recovery. Our goal is to ensure that every patient feels heard,
+          supported, valued, and treated with compassion.
+        </p>
+
+        <p className="font-bold">Family Involvement in Treatment Planning</p>
+        <p>
+          We believe that family involvement is an important part of the
+          treatment and recovery process. We welcome and encourage family
+          members and loved ones to participate in treatment planning, when
+          appropriate and with the patient’s consent. Our goal is to foster open
+          communication, promote shared decision-making, and ensure that the
+          patient’s needs, preferences, and goals remain at the center of care.
+          Together, we strive to create a supportive, collaborative approach
+          that promotes positive outcomes, continuity of care, and successful
+          recovery.
+        </p>
+
+        <p className="font-bold">Family Education and Support</p>
+        <p>
+          We are committed to providing compassionate, patient-centered care
+          that recognizes the important role families play in the healing and
+          recovery process. We strive to empower patients and their loved ones
+          through education, open communication, and ongoing support. Our
+          healthcare team is dedicated to providing families with the
+          information, resources, and guidance they need to better understand
+          their loved one’s condition, treatment plan, and care needs. We
+          encourage questions, welcome family involvement, and work
+          collaboratively to ensure families feel informed, supported,
+          respected, and confident throughout their healthcare journey.
+        </p>
+
+        <h3 className="text-xl font-semibold text-[#0097b2]">
           Personalized Therapy Programs
         </h3>
 
